@@ -122,11 +122,3 @@ Mesmo sem domínio total de todos os conceitos, foi fundamental para:
 - Evoluir como desenvolvedor
 
 ---
-
-## Contato
-
-Caso queira conversar, dar feedback ou oportunidades:
-
-- **GitHub:** https://github.com/joaoviitordev  
-- **LinkedIn:** https://www.linkedin.com/in/joaovitor-faria/  
-- **Email:** joaovitorgomesdefaria@gmail.com
